@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UC Event - Add Event</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside id="side">
+            <div class="eventlogo">
+                <h1>📆</h1>
+                <h2>Event Hub</h2>
+            </div>
+            <nav id="menu">
+                <a href="main.html" class="active">🏠 Dashboard</a>
+                <a href="addevent.html">➕ Add Event</a>
+                <a href="main.html">☷ View Event</a>
+                <a href="login.html">🚪 Logout</a>
+            </nav>
+        </aside>
+
+        <main id="content" class="add-content">
+            <header class="add-header">
+                <h2>➕ Add New Event</h2>
+            </header>
+
+            <section class="add-section">
+                <form>
+                    <div class="add-form-grid">
+                        <div>
+                            <div class="form-group">
+                                <label for="title">Event Title</label>
+                                <input type="text" id="title" placeholder="Enter event title">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="category">Category</label>
+                                <select id="category">
+                                    <option selected>Select category</option>
+                                    <option>Conference</option>
+                                    <option>Workshop</option>
+                                    <option>Party</option>
+                                    <option>Sports</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="location">Location</label>
+                                <input type="text" id="location" placeholder="Enter location">
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="form-group">
+                                <label for="description">Description</label>
+                                <textarea id="description" rows="4" placeholder="Enter event description..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="capacity">Capacity</label>
+                                <input type="number" id="capacity" placeholder="Enter maximum attendees">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="status">Status</label>
+                                <select id="status">
+                                    <option selected>Select status</option>
+                                    <option>Upcoming</option>
+                                    <option>Ongoing</option>
+                                    <option>Completed</option>
+                                    <option>Cancelled</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="save-btn">💾 Save Event</button>
+                        <button type="reset" class="cancel-btn">✖ Cancel</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
